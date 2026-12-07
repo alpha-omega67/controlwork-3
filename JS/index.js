@@ -87,3 +87,11 @@ const newContracts = contracts.map((el) => {
 });
 
 console.log(newContracts);
+
+// Задание 2
+
+const availableContracts = newContracts.filter((el) => {
+  return el.completed !== true && witcher.level >= el.requiredLevel;
+});
+
+console.log(availableContracts);
