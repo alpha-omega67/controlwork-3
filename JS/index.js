@@ -120,3 +120,36 @@ const fullBank = geraltBank.reduce((acc, products) => {
 }, 0);
 
 console.log(fullBank + witcher.gold);
+
+// Задание 5
+
+while (true) {
+  let newContract = prompt("Введите id контракта, который хотите выполнить");
+  if (newContract === null) {
+    break;
+  }
+  let foundContract = newContracts.find((el) => {
+    return el.id === Number(newContract);
+  });
+
+  if (foundContract === undefined) {
+    alert("Такого контракта не существует !");
+    continue;
+  }
+
+  if (foundContract.completed === true) {
+    alert("Контракт уже выполнен !");
+    continue;
+  }
+
+  if (witcher.level < foundContract.requiredLevel) {
+    alert("Уровень слишком мал !");
+    continue;
+  }
+
+  foundContract.completed = true;
+
+  witcher.gold += foundContract.totalReward;
+
+  break;
+}
