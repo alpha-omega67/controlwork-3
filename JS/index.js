@@ -108,3 +108,15 @@ const valuableContracts = newContracts.filter((el) => {
 });
 
 console.log(valuableContracts);
+
+// Задание 4
+
+const geraltBank = newContracts.filter((el) => {
+  return el.completed === true;
+});
+
+const fullBank = geraltBank.reduce((acc, products) => {
+  return acc + products.totalReward;
+}, 0);
+
+console.log(fullBank + witcher.gold);
