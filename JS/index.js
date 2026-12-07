@@ -95,3 +95,16 @@ const availableContracts = newContracts.filter((el) => {
 });
 
 console.log(availableContracts);
+
+// Задание 3
+
+const valuableContracts = newContracts.filter((el) => {
+  return (
+    el.completed === true &&
+    el.loot.some((pp) => {
+      return pp.price >= 100;
+    })
+  );
+});
+
+console.log(valuableContracts);
