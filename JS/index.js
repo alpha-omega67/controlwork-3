@@ -1,0 +1,71 @@
+const witcher = {
+  name: "Геральт",
+  level: 4,
+  gold: 500,
+};
+
+const contracts = [
+  {
+    id: 1,
+    monster: "Утопец",
+    location: "Велен",
+    requiredLevel: 2,
+    reward: 150,
+    completed: true,
+    loot: [
+      { name: "Коготь", price: 20, quantity: 3 },
+      { name: "Клык", price: 30, quantity: 2 },
+    ],
+  },
+  {
+    id: 2,
+    monster: "Грифон",
+    location: "Белый Сад",
+    requiredLevel: 4,
+    reward: 450,
+    completed: true,
+    loot: [
+      { name: "Перо", price: 80, quantity: 2 },
+      { name: "Глаз грифона", price: 150, quantity: 1 },
+    ],
+  },
+  {
+    id: 3,
+    monster: "Леший",
+    location: "Велен",
+    requiredLevel: 8,
+    reward: 1000,
+    completed: false,
+    loot: [{ name: "Сердце лешего", price: 350, quantity: 1 }],
+  },
+  {
+    id: 4,
+    monster: "Гуль",
+    location: "Велен",
+    requiredLevel: 3,
+    reward: 250,
+    completed: false,
+    loot: [
+      { name: "Кровь гуля", price: 50, quantity: 3 },
+      { name: "Коготь", price: 20, quantity: 2 },
+    ],
+  },
+  {
+    id: 5,
+    monster: "Накер",
+    location: "Скеллиге",
+    requiredLevel: 3,
+    reward: 200,
+    completed: true,
+    loot: [{ name: "Зуб накера", price: 40, quantity: 3 }],
+  },
+  {
+    id: 6,
+    monster: "Полуденница",
+    location: "Белый Сад",
+    requiredLevel: 4,
+    reward: 400,
+    completed: false,
+    loot: [{ name: "Эссенция призрака", price: 120, quantity: 2 }],
+  },
+];
