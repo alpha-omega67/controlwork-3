@@ -69,3 +69,21 @@ const contracts = [
     loot: [{ name: "Эссенция призрака", price: 120, quantity: 2 }],
   },
 ];
+
+// Задание 1
+
+const newContracts = contracts.map((el) => {
+  let lootPrice = el.loot.reduce((acc, products) => {
+    return acc + products.price * products.quantity;
+  }, 0);
+
+  let totalQuantity = el.loot.reduce((acc, products) => {
+    return acc + products.quantity;
+  }, 0);
+
+  let totalReward = lootPrice + el.reward;
+
+  return { ...el, lootPrice, totalQuantity, totalReward };
+});
+
+console.log(newContracts);
