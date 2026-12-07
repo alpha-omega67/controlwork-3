@@ -153,3 +153,21 @@ while (true) {
 
   break;
 }
+
+// Задание 6
+
+const allNewCoontracts = newContracts.filter((el) => {
+  return el.completed === true;
+});
+
+const statistics = {
+  name: witcher.name,
+  gold: witcher.gold,
+  completedContracts: allNewCoontracts.length,
+  remainingContracts: contracts.length - allNewCoontracts.length,
+  defeatedMonsters: allNewCoontracts.map((el) => {
+    return el.monster;
+  }),
+};
+
+console.log(statistics);
